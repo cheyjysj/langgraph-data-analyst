@@ -1,0 +1,30 @@
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*.so
+
+# 虚拟环境
+.env
+.venv
+venv/
+env/
+
+# IDE 配置（PyCharm / VS Code）
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志和临时文件
+*.log
+outputs/
+temp/
+
+# 敏感配置（API Key 等）
+config.py
+secrets.py
+.env.local
+
+# 可选忽略数据文件（如果数据文件较大或不需要提交）
+# data/*.csv
+# data/*.xlsx
